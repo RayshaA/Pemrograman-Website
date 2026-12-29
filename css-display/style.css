@@ -1,0 +1,73 @@
+/* Display/* Display Block */
+.box-1 {
+    background: red;
+    display: block;
+}
+
+.box-2 {
+    background: orange;
+    display: block;
+}
+
+.box-3 {
+    background: yellow;
+    display: block;
+}
+
+/* Display Inline */
+nav ul li {
+    background: rgb(20, 18, 18);
+    display: inline;
+    padding: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Display Inline-Block */
+.box-4 {
+    background: green;
+    display: inline-block;
+}
+
+.box-5 {
+    background: blue;
+    display: inline-block;
+}
+
+.box-6 {
+    background: purple;
+    display: inline-block;
+}
+
+/* Display Flex */
+.container {
+    display: flex;
+    background-color: antiquewhite;
+    padding: 30px;
+}
+
+.flex-item {
+    background-color: rgb(64, 101, 137);
+    color: white;
+    margin: 10px;
+    padding: 20px;
+    font-size: 30px;
+}
+
+/* Display Grid */
+.grid-container {
+    background-color: brown;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+}
+
+.grid-item {
+    background-color: rgb(64, 101, 137);
+    color: white;
+    padding: 10px;
+    align-items: center;
+}

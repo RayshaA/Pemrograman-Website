@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+/* Header / Hero */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #1e293b;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #38bdf8;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+/* Tentang Saya & Portfolio */
+.about,
+.portfolio {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px 0;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+/* Portfolio (Flexbox) */
+.portfolio-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1 1 200px;
+    background-color: #1e293b;
+    border-radius: 10px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #1e293b;
+}
+
+footer a {
+    color: #38bdf8;
+}
